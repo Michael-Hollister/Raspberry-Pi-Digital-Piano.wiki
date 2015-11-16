@@ -2,4 +2,4 @@
 
 ## Guides
 [IDE Setup](https://github.com/Michael-Hollister/Raspberry-Pi-Digital-Piano/wiki/IDE-Setup)  
-Example Code
+[Example Code](https://github.com/Michael-Hollister/Raspberry-Pi-Digital-Piano/wiki/Example-Code)
